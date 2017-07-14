@@ -27,14 +27,3 @@ A. Update to Wine-Overwatch 2.12 (or above)
 
 ### Q. I'm trying to debug something and need to filter out all of the d3d noise
 A. `WINEDEBUG=fixme-d3d11,err-d3d11,fixme-dxgi,fixme-d3d,err-d3d,fixme-d3d_shader`
-
-## PTR
-### Q. Why *doesn't* the Overwatch PTR work?
-A. Probably mscoree `CLRDebugging`, see issue [#17](https://github.com/gamax92/wine-overwatch/issues/17)
-
-### Q. Why *does* the Overwatch PTR work?
-A. Because it doesn't want CLRDebugging. Some PTR versions do, some PTR versions don't.
-
-### Q. I work at Blizzard and want to fix the PTR, what do I need to do?
-A. Make Overwatch gracefully handle `CLASS_E_CLASSNOTAVAILABLE` as a return value from CLRCreateInstance.  
-Surely you can just turn off debugging if the needed class isn't there.
