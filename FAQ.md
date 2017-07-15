@@ -1,9 +1,6 @@
 ## Setup
-### Q. Overwatch gives a popup saying "Game Initialization Failed!"
-A. You're not running the game with Wine-Overwatch
-
-### Q. Battle.net won't let me install Overwatch, saying "A 64-bit operating system is required."
-A. You didn't build or install the multilib Wine correctly.
+### Q. I'm getting error message ____!
+A. [Shit Overwatch Says](https://github.com/gamax92/wine-overwatch/wiki/Shit-Overwatch-Says)
 
 ### Q. Overwatch just updated and now it won't run / ___ is broken / has issue ___!
 A. Chances are we already know and are looking into it. Monitor the [issue tracker](https://github.com/gamax92/wine-overwatch/issues) for any updates.
@@ -11,6 +8,8 @@ A. Chances are we already know and are looking into it. Monitor the [issue track
 ## Once it's running
 ### Q. Why does Overwatch run so badly?
 A. Wine D3D11 isn't very optimized yet, so it's not going to run great, regardless of hardware.
+
+Overwatch being so optimized and CPU-light works out really well here, since Wine D3D11 isn't very optimized and very CPU-heavy, making it "balance out".
 
 ### Q. How do I improve performance?
 A:
@@ -27,3 +26,10 @@ A. Update to Wine-Overwatch 2.12 (or above)
 
 ### Q. I'm trying to debug something and need to filter out all of the d3d noise
 A. `WINEDEBUG=fixme-d3d11,err-d3d11,fixme-dxgi,fixme-d3d,err-d3d,fixme-d3d_shader`
+
+## Other
+### Q. Why doesn't Wine rewrite D3D10/11 into Vulkan instead of OpenGL?
+A. A lot of reasons, including: Vulkan not yet existing in mid-2015, less GPU support, and much more complicated.
+
+### Q. Why doesn't Overwatch use Vulkan?
+A. Because Titan started development in 2007 (Vulkan didn't exist), Overwatch started development as a reuse of those assets in 2014 (Vulkan didn't exist), was announced at BlizzCon 2014 (Vulkan didn't exist), had a private beta to iron out bugs 2015-2016 (Vulkan had been announced), and finally released in May 2016 (Vulkan had only been released for 3 months).
