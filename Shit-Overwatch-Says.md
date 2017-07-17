@@ -7,7 +7,7 @@ You're not running the game with wine-overwatch.
 * Wine D3D11 is annoying. 
 * If you're on an Nvidia card, install the proprietary Nvidia drivers.
 * If you're on an AMD card, try the latest mesa and/or AMDGPU-PRO if possible.
-* If you're on an Intel card, uhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+* If you're on an Intel card, the game doesn't work at the moment ([#21](https://github.com/gamax92/wine-overwatch/issues/21)).
 
 ### 0xE696C954(1544) : Assertion Failed: 0xCA2A37BA  "0x811C9DC5"
 Overwatch is trying to use `SO_RANDOMIZE_PORT`, Wine doesn't know what that is, so crashy it goes.
