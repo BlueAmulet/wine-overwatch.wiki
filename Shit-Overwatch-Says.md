@@ -6,7 +6,7 @@ You're not running the game with wine-overwatch.
 ### "No compatible graphics hardware found. (0xE0070150)"
 * Wine D3D11 is annoying. 
 * If you're on an Nvidia card, install the proprietary Nvidia drivers.
-* If you're on an AMD card, try the latest mess and/or AMDGPU-PRO if possible.
+* If you're on an AMD card, try the latest mesa and/or AMDGPU-PRO if possible.
 * If you're on an Intel card, uhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
 
 ### 0xE696C954(1544) : Assertion Failed: 0xCA2A37BA  "0x811C9DC5"
@@ -16,7 +16,7 @@ Update to wine-ow 2.12 commit [0f27126](https://github.com/gamax92/wine-overwatc
 
 ### fixme:mscoree:CLRCreateInstance not implemented for class {bacc578d-fbdd-48a4-969f-02d932b74634}
 ([CLRCreateInstance](https://docs.microsoft.com/en-us/dotnet/framework/unmanaged-api/hosting/clrcreateinstance-function) class [CLRDebugging](https://github.com/Microsoft/clrmd/blob/master/src/Microsoft.Diagnostics.Runtime/ICorDebug/ICorDebugHelpers.cs#L16))  
-Something else fucked up earlier in the chain, OW seems to try to open this class if it crashes after it's initalized far enough.
+Something else fucked up earlier in the chain, OW seems to try to open this class if it crashes after it's initialized far enough.
 
 CLRDebugging is complicated to implement, which is why it hasn't been.
 
