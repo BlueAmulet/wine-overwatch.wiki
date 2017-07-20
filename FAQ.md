@@ -5,6 +5,12 @@ A. [Shit Overwatch Says](https://github.com/gamax92/wine-overwatch/wiki/Shit-Ove
 ### Q. Overwatch just updated and now it won't run / ___ is broken / has issue ___!
 A. Chances are we already know and are looking into it. Monitor the [issue tracker](https://github.com/gamax92/wine-overwatch/issues) for any updates.
 
+### Q. Will this work on macOS?
+A. No, for two main reasons:  
+\- The anti-debugger ntdll hooks, needed to make Overwatch run at all, are currently only implemented on Linux. You could make a macOS implementation of them, but:  
+\- Overwatch running under Wine D3D11 needs at least OpenGL 4.3, preferably 4.5+. macOS is (likely permanently) stuck at OpenGL 4.1.  
+Making Wine-Overwatch run on macOS would require a macOS implementation of the hooks *and* making Wine D3D11 function with just OpenGL 4.1.
+
 ## Once it's running
 ### Q. Why does Overwatch run so badly?
 A. Wine D3D11 isn't very optimized yet, so it's not going to run great, regardless of hardware.
