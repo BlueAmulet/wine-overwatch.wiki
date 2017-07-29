@@ -27,7 +27,7 @@ In-game, Killcams should be set to `Always Skip` to avoid a bug (see below)
   * Killcams seem to exasperate this bug
 * Bastion's gun (on the default skin) becomes much too bright in certain areas ([#19](https://github.com/gamax92/wine-overwatch/issues/19)).
   * Reliable trigger: the outside area on Horizon Lunar Colony
-* Roadhog's gun is very, very bright
+* Roadhog's gun is very, very bright. This is probably related to Wine D3D11's super bright bloom everywhere (Wine bug [43406](https://bugs.winehq.org/show_bug.cgi?id=43406))
 * Any other thing on [the issue tracker](https://github.com/gamax92/wine-overwatch/issues).
 
 # Fixed issues
