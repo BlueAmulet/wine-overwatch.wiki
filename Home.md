@@ -25,6 +25,7 @@ In-game, Killcams should be set to `Always Skip` to avoid a bug (see below)
   * Reliable trigger: the spawn room in the Training Area
 * Very rarely the game will load to a black game world, and freeze upon quitting to the main menu. ([#24](https://github.com/gamax92/wine-overwatch/issues/24))
   * Killcams seem to exasperate this bug
+  * Somehow caused by CSMT, disabling CSMT avoids the bug completely.
 * Bastion's gun (on the default skin) becomes much too bright in certain areas ([#19](https://github.com/gamax92/wine-overwatch/issues/19)).
   * Reliable trigger: the outside area on Horizon Lunar Colony
 * Roadhog's gun is very, very bright. This is probably related to Wine D3D11's super bright bloom everywhere (Wine bug [43406](https://bugs.winehq.org/show_bug.cgi?id=43406))
